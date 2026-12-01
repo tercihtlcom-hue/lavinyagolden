@@ -1,16 +1,7 @@
 import { SITE } from '@/lib/site'
+import { SERVICES, SERVICE_IMAGES } from '@/lib/data'
 
-type Tile = { alt: string; src?: string; em?: string; label?: string; a?: string; b?: string }
-
-// Gerçek paylaşım fotoğraflarını public/images/ içine koyup `src` ile bağlayabilirsin.
-const TILES: Tile[] = [
-  { alt: 'Dudak renklendirme', src: '/images/dudak-renklendirme.webp' },
-  { alt: 'Lavinya Golden Ankara tabelası', src: '/images/lavinya-tabela.png' },
-  { alt: 'Kirpik lifting', src: '/images/kirpik-lifting.svg' },
-  { alt: 'Epilasyon', em: '🌸', label: 'Epilasyon', a: '#4c1d95', b: '#1e1b4b' },
-  { alt: 'Hydrafacial cilt bakımı', em: '✨', label: 'Hydrafacial', a: '#9d174d', b: '#1e1b4b' },
-  { alt: 'Saç vitamini', em: '💇‍♀️', label: 'Saç Vitamini', a: '#155e75', b: '#1e1b4b' },
-]
+const TILES = SERVICES.map((s) => ({ alt: s.title, src: SERVICE_IMAGES[s.id].insta, desc: SERVICE_IMAGES[s.id].alt }))
 
 const IgIcon = ({ s = 24 }: { s?: number }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
@@ -31,15 +22,8 @@ export default function Instagram() {
         </div>
         <div className="instagram-grid">
           {TILES.map((t, i) => (
-            <a key={t.alt} href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" className="insta-card" aria-label={`${t.alt} — Instagram’da gör`} style={{ '--delay': `${i * 0.1}s` } as React.CSSProperties}>
-              {t.src ? (
-                <div className="insta-img" role="img" aria-label={t.alt} style={{ backgroundImage: `url("${t.src}")` }}></div>
-              ) : (
-                <div className="insta-tile" style={{ '--tile-a': t.a, '--tile-b': t.b } as React.CSSProperties}>
-                  <span className="em" aria-hidden="true">{t.em}</span>
-                  <span className="tt">{t.label}</span>
-                </div>
-              )}
+            <a key={t.alt} href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" className="insta-card" aria-label={`${t.alt} — Instagram’da gör (yeni sekmede açılır)`} style={{ '--delay': `${i * 0.1}s` } as React.CSSProperties}>
+              <img className="insta-img" src={t.src} alt={t.desc} width={600} height={600} loading="lazy" decoding="async" />
               <div className="insta-overlay"><IgIcon /><span>@{SITE.instagramHandle}</span></div>
             </a>
           ))}

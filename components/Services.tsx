@@ -1,7 +1,7 @@
 'use client'
 import { useEffect } from 'react'
 import { useModal } from '@/context/ModalContext'
-import { SERVICES } from '@/lib/data'
+import { SERVICES, SERVICE_IMAGES } from '@/lib/data'
 
 export default function Services() {
   const { openModal } = useModal()
@@ -57,7 +57,7 @@ export default function Services() {
               onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(s.id) } }}
               onClick={() => openModal(s.id)}
             >
-              <div className="card-bg"></div>
+              <div className="card-bg"><img src={SERVICE_IMAGES[s.id].card} alt={SERVICE_IMAGES[s.id].alt} width={800} height={600} loading="lazy" decoding="async" /></div>
               <div className="card-content">
                 <h3>{s.title}</h3>
                 <p>{s.shortDesc}</p>

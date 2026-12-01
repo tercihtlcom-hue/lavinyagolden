@@ -52,3 +52,12 @@ export const FAQS = [
   { q: 'Dudak renklendirme acıtır mı, iyileşme nasıl olur?', a: 'Hassasiyet kişiden kişiye değişir; iyileşme sürecinde dudakta geçici renk ve kuruluk görülebilir. Uygulama sonrası bakım önerilerini randevuda detaylı anlatıyoruz.' },
   { q: 'Fiyatlar nedir?', a: 'Fiyatlar uygulanacak bölgeye ve seans planına göre değiştiği için güncel fiyat ve kampanyalar için WhatsApp’tan bize yazabilirsiniz.' },
 ]
+
+export const SERVICE_IMAGES: Record<number, { card: string; insta: string; alt: string }> = {
+  1: { card: '/images/hizmet-hydrafacial.webp', insta: '/images/insta-hydrafacial.webp', alt: 'Hydrafacial cihazıyla cilt bakımı yapan uzman' },
+  2: { card: '/images/hizmet-bolgesel-incelme.webp', insta: '/images/insta-bolgesel-incelme.webp', alt: 'Karın bölgesine bölgesel incelme cihazı uygulayan uzman' },
+  3: { card: '/images/hizmet-kirpik-lifting.webp', insta: '/images/insta-kirpik-lifting.webp', alt: 'Kirpik lifting uygulaması yapan uzman' },
+  4: { card: '/images/hizmet-epilasyon.webp', insta: '/images/insta-epilasyon.webp', alt: 'Lazer epilasyon uygulaması yapan uzman' },
+  5: { card: '/images/hizmet-dudak-renklendirme.webp', insta: '/images/insta-dudak-renklendirme.webp', alt: 'Dudak renklendirme sonrası dudak görünümü' },
+  6: { card: '/images/hizmet-sac-vitamini.webp', insta: '/images/insta-sac-vitamini.webp', alt: 'Saç derisine saç vitamini bakımı uygulayan uzman' },
+}

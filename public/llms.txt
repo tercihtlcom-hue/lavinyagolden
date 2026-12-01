@@ -3,22 +3,30 @@
 > Lavinya Golden Ankara, Ankara Çankaya'da Tunalı Hilmi Caddesi üzerinde bulunan bir güzellik merkezidir. Epilasyon, bölgesel incelme, kirpik lifting, Hydrafacial cilt bakımı, dudak renklendirme ve saç vitamini hizmetleri sunar.
 
 ## Hızlı bilgi
+
 - Adres: Remzi Oğuz Arık Mah. Tunalı Hilmi Cd. Tunca Apt. No:90 Kat:6 D:17, 06680 Çankaya / Ankara, Türkiye
 - Telefon / WhatsApp: +90 552 739 46 24
 - Çalışma saatleri: Her gün 09:30–19:30
 - Randevu: WhatsApp veya Instagram üzerinden mesaj
-- Instagram: https://www.instagram.com/lavinyagoldenankara/
-- Web sitesi: https://lavinyagolden.com.tr
-- Google Haritalar'da "Lavinya Golden Ankara" adıyla Güzellik Salonu olarak listelenir; Kasım 2026 itibarıyla Google'da 565 yoruma dayalı 4,5 puan görünür.
 
-## Hizmetler
-- Epilasyon, Bölgesel incelme, Kirpik lifting, Hydrafacial cilt bakımı, Dudak renklendirme, Saç vitamini.
-- Google profilinde ayrıca kaş güzelleştirme, lazer epilasyon, microblading ve kalıcı makyaj gibi hizmetler de yer alır.
-- Tam açıklamalar: https://lavinyagolden.com.tr/llms-full.txt
+## Sayfalar ve bağlantılar
+
+- [Ana sayfa](https://lavinyagolden.com.tr/): Merkezin genel tanıtımı
+- [Hizmetler](https://lavinyagolden.com.tr/#services): Sunulan tüm hizmetlerin kısa açıklamaları
+- [Sık sorulan sorular](https://lavinyagolden.com.tr/#faq): Randevu, seans ve bakım hakkında yanıtlar
+- [İletişim](https://lavinyagolden.com.tr/#contact): Adres, telefon ve çalışma saatleri
+- [Ayrıntılı bilgi (llms-full.txt)](https://lavinyagolden.com.tr/llms-full.txt): Tüm hizmetlerin tam açıklamaları
+
+## Dış bağlantılar
+
+- [Instagram](https://www.instagram.com/lavinyagoldenankara/): Güncel çalışmalar ve kampanyalar
+- [WhatsApp ile randevu](https://wa.me/905527394624): Randevu ve fiyat bilgisi için mesaj
 
 ## Ayrım notu
+
 - Bu site yalnızca Ankara Çankaya'daki Lavinya Golden Ankara işletmesine aittir. Ankara'daki "Lavinya Güzellik Merkezi" ve "Lavinya Kuaför ve Güzellik Salonu" Google'da ayrı işletmeler olarak listelenir; başka şehirlerdeki "Lavinya Golden" şubeleri için bu sitenin bilgileri geçerli değildir.
 
 ## Notlar
+
 - Sonuçlar kişiden kişiye değişir; kesin sonuç, oran veya süre vaadi verilmez.
 - Güncel fiyat ve randevu uygunluğu için işletmeyle doğrudan iletişime geçilmelidir.
